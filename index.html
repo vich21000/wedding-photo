@@ -12,7 +12,7 @@ fetch('./gallery.json',{cache:'no-store'}).then(r=>r.json()).then(({url})=>{
 if(!/^https:\/\/[a-z0-9-]+\.trycloudflare\.com\/?$/.test(url))return
 const a=document.querySelector('#go')
 a.href=url;a.hidden=false
-document.querySelector('#status').textContent='ใช้ชื่อ guest และรหัสงานที่ได้รับจากบ่าวสาว'
+document.querySelector('#status').textContent='ถ่ายเซลฟี่หรือเลือกรูปจากมือถือเพื่อค้นหารูปของคุณ'
 document.querySelector('#retry').hidden=true
 }).catch(()=>{})
 </script></html>
